@@ -17,9 +17,9 @@ The challenge: lapsed policies represent less than 7% of the dataset, creating a
 
 ```
 ├── README.md
-├── insurance_lapse_EDA.ipynb         # Exploratory data analysis
-├── insurance_lapse_ML.ipynb          # Model building and evaluation
-└── portfolio_case_study.docx         # Full portfolio write-up (non-technical)
+├── insurance_lapse_EDA.ipynb                    # Exploratory data analysis
+├── insurance_lapse_ML.ipynb                     # Model building and evaluation
+└── Portfolio_Insurance_Lapse_Prediction.docx    # Full portfolio write-up (non-technical)
 ```
 
 ---
