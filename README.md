@@ -26,9 +26,9 @@ The challenge: lapsed policies represent less than 7% of the dataset, creating a
 
 ## Dataset
 
-**Source:** [Kaggle — Health Insurance Lapse Dataset](https://www.kaggle.com/) (Itssuru, 2020)
+**Source:** [Kaggle — Health Insurance Lapse Dataset](https://www.kaggle.com/datasets/itssuru/health-insurance-premium-of-customers) (Itssuru, 2020)
 
-- 76,855 health insurance policies from an Indian insurer
+- 76,855 health insurance policies (post-cleaning) from an Indian insurer
 - Lapse rate: ~6.2% (4,780 lapsed vs. 72,075 active)
 - 15 features after preprocessing
 
