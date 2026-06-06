@@ -109,6 +109,9 @@ Open `insurance_lapse_EDA.ipynb` first for data exploration, then `insurance_lap
 | imbalanced-learn | 0.5.0 |
 | xgboost | 0.90 |
 
+> **Note:** This project was built in 2022 as part of undergraduate thesis work.
+> Current freelance stack is PostgreSQL and Tableau.
+
 ---
 
 ## References
